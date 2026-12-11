@@ -1,0 +1,15 @@
+{
+  "client_id": "https://rosesnoses.github.io/nebula-cimd-pilot/client.json",
+  "client_name": "Aurion Nebula CIMD access-only pilot",
+  "redirect_uris": [
+    "http://127.0.0.1:52841/callback"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid"
+}
